@@ -2,20 +2,22 @@
 
 [简体中文](https://github.com/phicomm-io/.github/blob/main/profile/README.md)
 
-Control PHICOMM and DAIKIN devices and view sensor readings by opening the device IP address in a browser on your home network. Connect to MQTT or Home Assistant, or manage multiple devices remotely with IoTCloud.
+Control PHICOMM, ORVIBO and DAIKIN devices and view sensor readings by opening the device IP address in a browser on your home network. Connect to MQTT or Home Assistant, or manage multiple devices remotely with IoTCloud.
 
-**[Project home][home] · [Downloads][downloads] · [Documentation][docs] · [Changelog][log] · [Community][community]**
+**[Project home][home] · [Downloads][downloads] · [Demos][demos] · [Documentation][docs] · [Changelog][log] · [Community][community]**
 
 ## Choose your device
 
 | Device | Model or hardware | Firmware and guides |
 | --- | --- | --- |
-| **TC1** power strip | A1 revision only | [Download][tc1-dl] · [Install][tc1-flash] · [Guide][tc1] |
-| **M1** air quality monitor | Original Wi-Fi module | [Download][m1-dl] · [Install][m1-flash] · [Guide][m1] |
-| **A1** air purifier | Original Wi-Fi module | [Download][a1-dl] · [Install][a1-flash] · [Guide][a1] |
-| **S30** smart plug | S30M-V1B | [Download][s30-dl] · [Install][s30-flash] · [Guide][s30] |
-| **DAIKIN G2** air quality monitor | BRY88AB151K | [Download][daikin-dl] · [Stock OTA][daikin-flash] · [Guide][daikin] |
-| **DAIKIN G3** air quality monitor with display | BRY88BBA15G | [Download][daikin-g3-dl] · [Install][daikin-g3-flash] · [Guide][daikin-g3] |
+| **TC1** power strip | A1 revision only | [Download][tc1-dl] · [Demo][tc1-demo] · [Install][tc1-flash] · [Guide][tc1] |
+| **M1** air quality monitor | Original Wi-Fi module | [Download][m1-dl] · [Demo][m1-demo] · [Install][m1-flash] · [Guide][m1] |
+| **A1** air purifier | Original Wi-Fi module | [Download][a1-dl] · [Demo][a1-demo] · [Install][a1-flash] · [Guide][a1] |
+| **S30** smart plug | S30M-V1B | [Download][s30-dl] · [Demo][s30-demo] · [Install][s30-flash] · [Guide][s30] |
+| **DAIKIN G2** air quality monitor | BRY88AB151K | [Download][daikin-dl] · [Demo][daikin-demo] · [Stock OTA][daikin-flash] · [Guide][daikin] |
+| **DAIKIN G3** air quality monitor with display | BRY88BBA15G | [Download][daikin-g3-dl] · [Web][daikin-g3-demo] · [Install][daikin-g3-flash] · [Guide][daikin-g3] |
+
+[G3 screen demo][screen] · [Platform demo][platform-demo] — Explore the LVGL screen and device dashboard with sample data.
 
 - **TC1** supports hardware revision A1 only. The A2 revision is unsupported. The TC1 A1 power strip and A1 purifier require different firmware.
 - **M1 and A1** installation guides cover original EMW3080B / MK3080B modules. The M1 Wi-Fi module and [sensor controller][mcu-guide] update separately. You can keep the stock controller for everyday use. We recommend the open-source controller for stock 11.x users and advise 17.x users to keep their stock firmware.
@@ -84,3 +86,12 @@ Start with the [contribution guide](https://github.com/phicomm-io/.github/blob/m
 [platform]: https://github.com/phicomm-io/iotcloud-community-mqtt
 [mcu]: https://github.com/phicomm-io/phicomm_m1_mcu_atsamd20
 [website]: https://github.com/phicomm-io/phicomm-io.github.io
+[tc1-demo]: https://phicomm-io.github.io/demos/tc1/
+[m1-demo]: https://phicomm-io.github.io/demos/m1/
+[a1-demo]: https://phicomm-io.github.io/demos/a1/
+[s30-demo]: https://phicomm-io.github.io/demos/s30-v1b/
+[daikin-demo]: https://phicomm-io.github.io/demos/daikin/
+[daikin-g3-demo]: https://phicomm-io.github.io/demos/daikin-g3/
+[demos]: https://phicomm-io.github.io/en/demos/
+[screen]: https://phicomm-io.github.io/dakin_lvgl/?lang=en
+[platform-demo]: https://phicomm-io.github.io/demos/platform/

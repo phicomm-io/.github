@@ -2,20 +2,22 @@
 
 [English](https://github.com/phicomm-io/.github/blob/main/profile/README.en.md)
 
-为斐讯和大金设备提供社区固件。配网后，用浏览器打开设备 IP 就能在家里控制设备、查看读数。也可以接入 MQTT、Home Assistant，或用 IoTCloud 远程管理多台设备。
+为斐讯、欧瑞博和大金设备提供社区固件。配网后，用浏览器打开设备 IP 就能在家里控制设备、查看读数。也可以接入 MQTT、Home Assistant，或用 IoTCloud 远程管理多台设备。
 
-**[项目首页][home] · [固件下载][downloads] · [文档中心][docs] · [更新动态][log] · [社群与反馈][community]**
+**[项目首页][home] · [固件下载][downloads] · [在线演示][demos] · [文档中心][docs] · [更新动态][log] · [社群与反馈][community]**
 
 ## 按设备选择固件
 
 | 设备 | 型号或硬件版本 | 固件与指南 |
 | --- | --- | --- |
-| **TC1** 智能排插 | 仅 A1 硬件版 | [下载][tc1-dl] · [免拆安装][tc1-flash] · [使用][tc1] |
-| **M1** 空气检测仪 | 原装 Wi-Fi 模组 | [下载][m1-dl] · [免拆安装][m1-flash] · [使用][m1] |
-| **A1** 空气净化器 | 原装 Wi-Fi 模组 | [下载][a1-dl] · [免拆安装][a1-flash] · [使用][a1] |
-| **S30** 智能插座 | S30M-V1B | [下载][s30-dl] · [安装][s30-flash] · [使用][s30] |
-| **大金 G2** 空气检测仪 | BRY88AB151K | [下载][daikin-dl] · [原厂 OTA][daikin-flash] · [使用][daikin] |
-| **大金 G3** 带屏空气检测仪 | BRY88BBA15G | [下载][daikin-g3-dl] · [安装][daikin-g3-flash] · [使用][daikin-g3] |
+| **TC1** 智能排插 | 仅 A1 硬件版 | [下载][tc1-dl] · [演示][tc1-demo] · [免拆安装][tc1-flash] · [使用][tc1] |
+| **M1** 空气检测仪 | 原装 Wi-Fi 模组 | [下载][m1-dl] · [演示][m1-demo] · [免拆安装][m1-flash] · [使用][m1] |
+| **A1** 空气净化器 | 原装 Wi-Fi 模组 | [下载][a1-dl] · [演示][a1-demo] · [免拆安装][a1-flash] · [使用][a1] |
+| **S30** 智能插座 | S30M-V1B | [下载][s30-dl] · [演示][s30-demo] · [安装][s30-flash] · [使用][s30] |
+| **大金 G2** 空气检测仪 | BRY88AB151K | [下载][daikin-dl] · [演示][daikin-demo] · [原厂 OTA][daikin-flash] · [使用][daikin] |
+| **大金 G3** 带屏空气检测仪 | BRY88BBA15G | [下载][daikin-g3-dl] · [网页演示][daikin-g3-demo] · [安装][daikin-g3-flash] · [使用][daikin-g3] |
+
+[大金 G3 屏幕演示][screen] · [管理平台演示][platform-demo]　使用示例数据体验 LVGL 屏幕和多设备管理。
 
 - **TC1** 请先核对硬件版本。A2 暂不支持，A1 版排插与 A1 空气净化器的固件不能混用。
 - **M1 和 A1** 的安装指南适用于原装 EMW3080B / MK3080B 模组。M1 的 Wi-Fi 固件与[传感器主控][mcu-guide]独立升级，日常使用可保留原厂主控。开源主控推荐原厂 11.x 用户使用，17.x 暂不建议迁移。
@@ -84,3 +86,12 @@
 [platform]: https://github.com/phicomm-io/iotcloud-community-mqtt
 [mcu]: https://github.com/phicomm-io/phicomm_m1_mcu_atsamd20
 [website]: https://github.com/phicomm-io/phicomm-io.github.io
+[tc1-demo]: https://phicomm-io.github.io/demos/tc1/
+[m1-demo]: https://phicomm-io.github.io/demos/m1/
+[a1-demo]: https://phicomm-io.github.io/demos/a1/
+[s30-demo]: https://phicomm-io.github.io/demos/s30-v1b/
+[daikin-demo]: https://phicomm-io.github.io/demos/daikin/
+[daikin-g3-demo]: https://phicomm-io.github.io/demos/daikin-g3/
+[demos]: https://phicomm-io.github.io/demos/
+[screen]: https://phicomm-io.github.io/dakin_lvgl/
+[platform-demo]: https://phicomm-io.github.io/demos/platform/

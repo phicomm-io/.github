@@ -1,43 +1,42 @@
-# IoTCloud community projects
+# IoTCloud community firmware
 
 [简体中文](https://github.com/phicomm-io/.github/blob/main/profile/README.md)
 
-Keep TC1 power strips, M1 air quality monitors, A1 air purifiers and documented DAIKIN air quality monitors useful with local web control, MQTT, Home Assistant and IoTCloud device management.
+Control PHICOMM and DAIKIN devices and view sensor readings by opening the device IP address in a browser on your home network. Connect to MQTT or Home Assistant, or manage multiple devices remotely with IoTCloud.
 
-**[Devices and features][devices] · [Install and update][install] · [Common questions][faq] · [Contribute][develop]**
+**[Project home][home] · [Downloads][downloads] · [Documentation][docs] · [Changelog][log] · [Community][community]**
 
-## Devices and features
+## Choose your device
 
-| Device | Main features | Use and installation |
+| Device | Model or hardware | Firmware and guides |
 | --- | --- | --- |
-| TC1 power strip, A1 hardware revision | Six outlets, power and energy, schedules and child lock | [Use][tc1] · [Install without disassembly][tc1-flash] |
-| M1 air quality monitor | PM2.5, formaldehyde, temperature, humidity, display and A1 automation; an optional open-source controller adds particle details, CO₂ display and music | [Use][m1] · [Install without disassembly][m1-flash] |
-| A1 air purifier | Fan control, automatic mode, filters, light ring, night mode and automation; a separate fresh-air variant is available | [Use][a1] · [Wired installation][a1-flash] |
-| DAIKIN air quality monitor | PM2.5, PM10, CO₂, temperature, humidity, TVOC and optional formaldehyde; A1 automation | [Use and install][daikin] · [BRY88AB151K stock OTA][daikin-flash] |
+| **TC1** power strip | A1 revision only | [Download][tc1-dl] · [Install][tc1-flash] · [Guide][tc1] |
+| **M1** air quality monitor | Original Wi-Fi module | [Download][m1-dl] · [Install][m1-flash] · [Guide][m1] |
+| **A1** air purifier | Original Wi-Fi module | [Download][a1-dl] · [Install][a1-flash] · [Guide][a1] |
+| **S30** smart plug | S30M-V1B | [Download][s30-dl] · [Install][s30-flash] · [Guide][s30] |
+| **DAIKIN G2** air quality monitor | BRY88AB151K | [Download][daikin-dl] · [Stock OTA][daikin-flash] · [Guide][daikin] |
+| **DAIKIN G3** air quality monitor with display | BRY88BBA15G | [Download][daikin-g3-dl] · [Install][daikin-g3-flash] · [Guide][daikin-g3] |
 
-The TC1 A1 hardware revision and the A1 purifier are different products. Their images are not interchangeable. TC1 A2 is unsupported. M1 / A1 guides target original EMW3080B / MK3080B modules; DAIKIN guides target the listed ESP32 devices with 4 MB Flash.
+- **TC1** supports hardware revision A1 only. The A2 revision is unsupported. The TC1 A1 power strip and A1 purifier require different firmware.
+- **M1 and A1** installation guides cover original EMW3080B / MK3080B modules. The M1 Wi-Fi module and [sensor controller][mcu-guide] update separately. You can keep the stock controller for everyday use. We recommend the open-source controller for stock 11.x users and advise 17.x users to keep their stock firmware.
 
-M1 Wi-Fi firmware and its sensor controller update separately. The [open-source controller][mcu] uses **GPL-3.0** and is recommended for stock **11.x** controllers. Stock **17.1.2.3 / 17.x** differs substantially and needs further analysis; migration is currently discouraged. Ordinary Wi-Fi OTA does not update the sensor controller. Basic air readings do not require this extra update. See the [controller guide][mcu-guide].
+## Setup and updates
 
-## Install and update
+- **First installation** — Read [Before flashing][prep], follow the installation link for your device, then use [Quick start][quick] to set up Wi-Fi.
+- **Already running community firmware** — Review past releases in the [changelog][log] and follow the [update guide][update] to choose the right file.
+- **Device management** — [Local access][local] · [Connect to IoTCloud][cloud] · [Self-hosting][deploy]
 
-Read [Before flashing][prep], follow the guide for your model, then use [Quick start][quick] for Wi-Fi setup. A local device page is sufficient for LAN use. For remote management, [connect to IoTCloud][cloud] or [host your own instance][deploy].
+## Community and support
 
-**[Existing 0.9.x downloads][downloads] · [Update guide][update] · [Demos][demos] · [Local connection][local]**
+[Join QQ group 1021750178][qq] · [Troubleshooting][troubleshooting] · [Report an issue][issues]
 
-**v1.0 is in development and has not been released.** Development includes bilingual interfaces, configuration backup and migration recovery, independent user readings in M1's formaldehyde / PM2.5 positions with one double click switching both, steadier PM2.5 readings and separate formaldehyde / PM2.5 buzzer switches off by default. User readings can come from local sensors, TC1 power, A1 main-fan output percentage, DAIKIN or the API. The separate DAIKIN `hub` provides configuration through its embedded WebUI; its MQTT Broker, upstream client, Bemfa forwarding and HAP can run concurrently. Downloads continue to provide existing 0.9.x artifacts. Check each release for its feature requirements.
-
-## Common questions
-
-[Troubleshooting][troubleshooting] covers Wi-Fi setup, indicators, MQTT and recovery. Reports should include the model, Wi-Fi firmware version, M1 controller version and reproduction steps. Remove passwords and tokens.
-
-Community: QQ group **1021750178** · [Join][qq] · [Report an issue][issues]
+Include your model, firmware version, steps to reproduce and, for M1, the sensor controller version. Remove passwords and tokens before sharing logs.
 
 ## Contribute
 
 | Project | Contents |
 | --- | --- |
-| [Device firmware][firmware] | TC1, M1, A1 and DAIKIN firmware, builds and user guides |
+| [Device firmware][firmware] | TC1, M1, A1, S30 and DAIKIN G2 / G3 firmware, builds and user guides |
 | [Developer documentation][protocols] | Bilingual HTTP / MQTT and controller protocols, configuration compatibility and test vectors |
 | [Shared frontend][frontend] | Device WebUIs, IoTCloud and demos |
 | [IoTCloud platform][platform] | MQTT access, accounts and deployment |
@@ -46,33 +45,42 @@ Community: QQ group **1021750178** · [Join][qq] · [Report an issue][issues]
 
 Start with the [contribution guide](https://github.com/phicomm-io/.github/blob/main/CONTRIBUTING.md) and [roadmap](https://github.com/phicomm-io/.github/blob/main/profile/ROADMAP.en.md). Each component documents its own license; third-party code retains its original license. This community project is independent of the manufacturers.
 
-[devices]: https://phicomm-io.github.io/en/#devices
-[install]: https://phicomm-io.github.io/en/#install
-[faq]: https://phicomm-io.github.io/en/#faq
-[develop]: https://phicomm-io.github.io/en/#develop
-[downloads]: https://phicomm-io.github.io/en/#releases
-[demos]: https://phicomm-io.github.io/en/#demos
-[local]: https://phicomm-io.github.io/local/
+[home]: https://phicomm-io.github.io/en/
+[downloads]: https://phicomm-io.github.io/en/downloads/
+[docs]: https://phicomm-io.github.io/en/docs/
+[log]: https://phicomm-io.github.io/guides/en/release-log.html
+[community]: https://phicomm-io.github.io/en/community/
+[tc1-dl]: https://phicomm-io.github.io/en/downloads/tc1/
+[tc1-flash]: https://phicomm-io.github.io/guides/en/tc1-no-disassembly-ethernet-wifi-ap.html
 [tc1]: https://phicomm-io.github.io/guides/en/tc1-guide.html
-[tc1-flash]: https://phicomm-io.github.io/guides/en/tc1-no-disassembly.html
-[m1]: https://phicomm-io.github.io/guides/en/m1-guide.html
+[m1-dl]: https://phicomm-io.github.io/en/downloads/m1/
 [m1-flash]: https://phicomm-io.github.io/guides/en/m1-no-disassembly.html
+[m1]: https://phicomm-io.github.io/guides/en/m1-guide.html
+[a1-dl]: https://phicomm-io.github.io/en/downloads/a1/
+[a1-flash]: https://phicomm-io.github.io/guides/en/a1-no-disassembly.html
 [a1]: https://phicomm-io.github.io/guides/en/a1-guide.html
-[a1-flash]: https://phicomm-io.github.io/guides/en/a1-m1-flash.html
-[daikin]: https://phicomm-io.github.io/guides/en/daikin-guide.html
+[s30-dl]: https://phicomm-io.github.io/en/downloads/s30/
+[s30-flash]: https://phicomm-io.github.io/guides/en/s30-flash.html
+[s30]: https://phicomm-io.github.io/guides/en/s30-guide.html
+[daikin-dl]: https://phicomm-io.github.io/en/downloads/daikin/
 [daikin-flash]: https://phicomm-io.github.io/guides/en/daikin-stock-ota.html
+[daikin]: https://phicomm-io.github.io/guides/en/daikin-guide.html
+[daikin-g3-dl]: https://phicomm-io.github.io/en/downloads/daikin-g3/
+[daikin-g3-flash]: https://phicomm-io.github.io/guides/en/daikin-g3-flash.html
+[daikin-g3]: https://phicomm-io.github.io/guides/en/daikin-g3-guide.html
+[mcu-guide]: https://phicomm-io.github.io/guides/en/m1-mcu-firmware.html
 [prep]: https://phicomm-io.github.io/guides/en/flash-prep.html
 [quick]: https://phicomm-io.github.io/guides/en/quick-start.html
 [update]: https://phicomm-io.github.io/guides/en/firmware-update.html
+[local]: https://phicomm-io.github.io/local/
 [cloud]: https://phicomm-io.github.io/guides/en/iotcloud-connect.html
 [deploy]: https://phicomm-io.github.io/guides/en/iotcloud-deploy.html
+[qq]: https://qm.qq.com/q/9L150V85kk?from=tim
 [troubleshooting]: https://phicomm-io.github.io/guides/en/faq.html
-[mcu-guide]: https://phicomm-io.github.io/guides/en/m1-mcu-firmware.html
-[protocols]: https://phicomm-io.github.io/iotcloud-community-protocols/en/
+[issues]: https://github.com/phicomm-io/.github/issues
 [firmware]: https://github.com/phicomm-io/iotcloud-community-firmware
+[protocols]: https://phicomm-io.github.io/iotcloud-community-protocols/en/
 [frontend]: https://github.com/phicomm-io/iotcloud-community-frontend
 [platform]: https://github.com/phicomm-io/iotcloud-community-mqtt
 [mcu]: https://github.com/phicomm-io/phicomm_m1_mcu_atsamd20
 [website]: https://github.com/phicomm-io/phicomm-io.github.io
-[issues]: https://github.com/phicomm-io/.github/issues
-[qq]: https://qm.qq.com/q/9L150V85kk?from=tim

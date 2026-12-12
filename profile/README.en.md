@@ -1,8 +1,8 @@
-# IoTCloud community firmware
+# OpenIoT Firmware
 
 [简体中文](https://github.com/phicomm-io/.github/blob/main/profile/README.md)
 
-Control PHICOMM, ORVIBO and DAIKIN devices and view sensor readings by opening the device IP address in a browser on your home network. Connect to MQTT or Home Assistant, or manage multiple devices remotely with IoTCloud.
+OpenIoT is community-maintained, open-source IoT firmware. Control PHICOMM, ORVIBO and DAIKIN devices and view sensor readings by opening the device IP address in a browser on your home network. Connect to MQTT or Home Assistant, or manage multiple devices remotely with IoTCloud.
 
 **[Project home][home] · [Downloads][downloads] · [Demos][demos] · [Documentation][docs] · [Changelog][log] · [Community][community]**
 
@@ -25,7 +25,7 @@ Control PHICOMM, ORVIBO and DAIKIN devices and view sensor readings by opening t
 ## Setup and updates
 
 - **First installation** — Read [Before flashing][prep], follow the installation link for your device, then use [Quick start][quick] to set up Wi-Fi.
-- **Already running community firmware** — Review past releases in the [changelog][log] and follow the [update guide][update] to choose the right file.
+- **Already running OpenIoT Firmware** — Review past releases in the [changelog][log] and follow the [update guide][update] to choose the right file.
 - **Device management** — [Local access][local] · [Connect to IoTCloud][cloud] · [Self-hosting][deploy]
 
 ## Community and support

@@ -1,8 +1,8 @@
-# IoTCloud 社区固件
+# OpenIoT 固件
 
 [English](https://github.com/phicomm-io/.github/blob/main/profile/README.en.md)
 
-为斐讯、欧瑞博和大金设备提供社区固件。配网后，用浏览器打开设备 IP 就能在家里控制设备、查看读数。也可以接入 MQTT、Home Assistant，或用 IoTCloud 远程管理多台设备。
+OpenIoT 是由社区维护的开放 IoT 固件，支持斐讯、欧瑞博和大金设备。配网后，用浏览器打开设备 IP 就能在家里控制设备、查看读数。也可以接入 MQTT、Home Assistant，或用 IoTCloud 远程管理多台设备。
 
 **[项目首页][home] · [固件下载][downloads] · [在线演示][demos] · [文档中心][docs] · [更新动态][log] · [社群与反馈][community]**
 
@@ -25,7 +25,7 @@
 ## 安装与使用
 
 - **首次安装**　阅读[刷机前准备][prep]，按上表对应的安装指南操作，再按[快速开始][quick]配网。
-- **已有社区固件**　在[更新动态][log]查看历史版本和变化，按[升级指南][update]选择对应文件。
+- **已安装 OpenIoT 固件**　在[更新动态][log]查看历史版本和变化，按[升级指南][update]选择对应文件。
 - **管理设备**　[本地直连][local] · [接入 IoTCloud][cloud] · [自行部署][deploy]
 
 ## 交流与反馈
